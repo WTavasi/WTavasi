@@ -155,7 +155,7 @@ music    Principal clarinet in two orchestras.
     C++17, CMake, CTest, GitHub Actions
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/3D-Solar-Navigator">source code</a> · 62 commits by me · pushed 2026-11-16
+    <a href="https://github.com/WTavasi/3D-Solar-Navigator">source code</a> · 66 commits by me · pushed 2026-11-30
 </pre>
 <!-- END projects -->
 
