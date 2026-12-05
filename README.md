@@ -185,7 +185,7 @@ music    Principal clarinet in two orchestras.
 STATUS     LAST UPDATE   PROJECT
 building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-escalation">elder-emergency-escalation</a>  <i># final-year project: real-time escalation engine</i>
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
-updating   2026-09-14    <a href="https://github.com/WTavasi/FinaTrack">finatrack</a>  <i># moving the UI from UIKit to SwiftUI</i>
+updating   2026-12-04    <a href="https://github.com/WTavasi/FinaTrack">finatrack</a>  <i># moving the UI from UIKit to SwiftUI</i>
 </pre>
 <!-- END ps -->
 
