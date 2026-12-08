@@ -24,7 +24,7 @@
 - **Who:** Wyclef Tavasi, final-year Computer Science & Informatics student at Strathmore University
 - **Looking for:** graduate or entry-level roles in **Cloud, DevOps and Networking**
 - **Available:** full-time from **January 2027**
-- **Best work:** [MzaziCare](https://github.com/WTavasi/elder-emergency-escalation) (real-time emergency escalation, 1,400+ tests) and a [consistent hashing load balancer](https://github.com/WTavasi/consistent-hashing-load-balancer)
+- **Best work:** [MzaziCare](https://github.com/WTavasi/elder-emergency-escalation) (real-time emergency escalation, 1,450 tests), [Jamo](https://github.com/WTavasi/Jamo) (iOS money app with a security-scanned backend) and a [consistent hashing load balancer](https://github.com/WTavasi/consistent-hashing-load-balancer)
 - **Core skills:** AWS, Docker, Kubernetes, Linux, Cisco networking, Python, TypeScript
 - **Experience:** Software Engineering Associate at Webmasters KE; Software Development & IT Support Intern at Delta Creative Solutions
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/WyclefTavasi) · [wycleftavasi@gmail.com](mailto:wycleftavasi@gmail.com)
@@ -103,7 +103,7 @@ music    Principal clarinet in two orchestras.
     updates and a full audit trail.
 
 <b>RESULTS</b>
-    + 1,417 automated tests, 12 of 12 system tests
+    + 1,450 automated tests, 12 of 12 system tests
     + escalates 57 ms after an unanswered deadline
     + care circle sees live updates in 16 ms
 
@@ -138,39 +138,47 @@ music    Principal clarinet in two orchestras.
 </pre>
 
 <pre>
-<b>$ man solar-navigator</b>
+<b>$ man jamo</b>
 
 <b>PROJECT</b>
-    3D-Solar-Navigator (Project Stellar) (team of six)
+    Jamo: all your money in one place (personal project, iOS)
 
 <b>WHAT IT DOES</b>
-    A Solar System scene drawn with raster graphics algorithms written from scratch in C++17. My
-    part involved testing and integration.
+    Brings M-Pesa, bank and online accounts together on one screen. The original UIKit app
+    (FinaTrack) is being rebuilt in SwiftUI with its own backend: signed device requests, a Secure
+    Enclave PIN and Keychain sessions, with services split into trust zones.
 
 <b>RESULTS</b>
-    + built the CTest pipeline on GitHub Actions
-    + 163 test cases: unit, integration and visual
+    + CI scans secrets, code, dependencies and images (gitleaks, Semgrep, OSV, Trivy)
+    + end-to-end sign-up and sign-in test against the full Docker stack
+    + 136 backend tests with coverage thresholds
 
 <b>BUILT WITH</b>
-    C++17, CMake, CTest, GitHub Actions
+    Swift, SwiftUI, UIKit, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/3D-Solar-Navigator">source code</a> · 66 commits by me · pushed 2026-11-30
+    <a href="https://github.com/WTavasi/Jamo">source code</a> · 29 commits · pushed 2026-12-08
 </pre>
 <!-- END projects -->
 
 <details>
-<summary><b>More projects</b> (iOS, machine learning, Java)</summary>
+<summary><b>More projects</b> (3D graphics, my portfolio, machine learning, bioinformatics, Java)</summary>
 
 <!-- BEGIN more-projects -->
 <pre>
-<a href="https://github.com/WTavasi/FinaTrack">finatrack</a>     iOS money tracker with Face ID login
-              Swift, UIKit, SwiftUI
-<a href="https://github.com/WTavasi/MataPredict">matapredict</a>   matatu overcrowding prediction (team)
-              Python, scikit-learn, Streamlit
-              <a href="https://matapredict-5seiycsqmwbumdomwionkh.streamlit.app/">live demo</a>
-<a href="https://github.com/WTavasi/FleaMart">fleamart</a>      store for student businesses (team)
-              Java, MySQL, JDBC
+<a href="https://github.com/WTavasi/3D-Solar-Navigator">solar-navigator</a>   interactive 3D Solar System, graphics from scratch (team; I ran testing and CI)
+                  C++17, CMake, CTest, GitHub Actions
+<a href="https://github.com/WTavasi/personal-portfolio">portfolio</a>         my portfolio: an interactive 3D concert hall
+                  JavaScript, Vite, GitHub Pages
+                  <a href="https://wtavasi.github.io/personal-portfolio/">live site</a>
+<a href="https://github.com/WTavasi/MataPredict">matapredict</a>       matatu overcrowding prediction (team)
+                  Python, scikit-learn, Streamlit
+                  <a href="https://matapredict-5seiycsqmwbumdomwionkh.streamlit.app/">live demo</a>
+<a href="https://github.com/WTavasi/computing-for-bioinformatics">bioinformatics</a>    fetching gene sequences and BFS/DFS on gene networks
+                  Python, Biopython, Jupyter
+                  <a href="https://colab.research.google.com/github/WTavasi/computing-for-bioinformatics/blob/main/166082_sequences.ipynb">open in Colab</a>
+<a href="https://github.com/WTavasi/FleaMart">fleamart</a>          store for student businesses (team)
+                  Java, MySQL, JDBC
 </pre>
 <!-- END more-projects -->
 
@@ -185,7 +193,7 @@ music    Principal clarinet in two orchestras.
 STATUS     LAST UPDATE   PROJECT
 building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-escalation">elder-emergency-escalation</a>  <i># final-year project: real-time escalation engine</i>
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
-updating   2026-12-08    <a href="https://github.com/WTavasi/FinaTrack">finatrack</a>  <i># moving the UI from UIKit to SwiftUI</i>
+building   2026-12-08    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># SwiftUI rebuild of FinaTrack with a secure backend</i>
 </pre>
 <!-- END ps -->
 

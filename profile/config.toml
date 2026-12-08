@@ -63,10 +63,10 @@ note = "multi-service e-commerce app; repo soon"
 
 [[process]]
 pid = 1003
-state = "updating"
-name = "finatrack"
-repo = "FinaTrack"
-note = "moving the UI from UIKit to SwiftUI"
+state = "building"
+name = "jamo"
+repo = "Jamo"
+note = "SwiftUI rebuild of FinaTrack with a secure backend"
 
 # ---------------------------------------------------------------
 # $ ls ~/projects
@@ -86,7 +86,7 @@ to emergency services until someone accepts. Severity is scored from \
 five weighted factors, with an SMS fallback when push fails, live \
 updates and a full audit trail."""
 proof = [
-  "1,417 automated tests, 12 of 12 system tests",
+  "1,450 automated tests, 12 of 12 system tests",
   "escalates 57 ms after an unanswered deadline",
   "care circle sees live updates in 16 ms",
 ]
@@ -110,27 +110,37 @@ proof = [
 stack = "Python, Flask, Docker, pytest"
 
 [[project]]
+command = "jamo"
+repo = "Jamo"
+featured = true
+title = "Jamo: all your money in one place"
+subtitle = "personal project, iOS"
+description = """Brings M-Pesa, bank and online accounts together on one \
+screen. The original UIKit app (FinaTrack) is being rebuilt in SwiftUI \
+with its own backend: signed device requests, a Secure Enclave PIN and \
+Keychain sessions, with services split into trust zones."""
+proof = [
+  "CI scans secrets, code, dependencies and images (gitleaks, Semgrep, OSV, Trivy)",
+  "end-to-end sign-up and sign-in test against the full Docker stack",
+  "136 backend tests with coverage thresholds",
+]
+stack = "Swift, SwiftUI, UIKit, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions"
+
+[[project]]
 command = "solar-navigator"
 repo = "3D-Solar-Navigator"
-featured = true
+featured = false
 team = true
-title = "3D-Solar-Navigator (Project Stellar)"
-subtitle = "team of six"
-description = """A Solar System scene drawn with raster graphics \
-algorithms written from scratch in C++17. My part involved testing \
-and integration."""
-proof = [
-  "built the CTest pipeline on GitHub Actions",
-  "163 test cases: unit, integration and visual",
-]
+summary = "interactive 3D Solar System, graphics from scratch (team; I ran testing and CI)"
 stack = "C++17, CMake, CTest, GitHub Actions"
 
 [[project]]
-command = "finatrack"
-repo = "FinaTrack"
+command = "portfolio"
+repo = "personal-portfolio"
 featured = false
-summary = "iOS money tracker with Face ID login"
-stack = "Swift, UIKit, SwiftUI"
+summary = "my portfolio: an interactive 3D concert hall"
+stack = "JavaScript, Vite, GitHub Pages"
+links = [["live site", "https://wtavasi.github.io/personal-portfolio/"]]
 
 [[project]]
 command = "matapredict"
@@ -139,7 +149,15 @@ featured = false
 team = true
 summary = "matatu overcrowding prediction (team)"
 stack = "Python, scikit-learn, Streamlit"
-demo = "https://matapredict-5seiycsqmwbumdomwionkh.streamlit.app/"
+links = [["live demo", "https://matapredict-5seiycsqmwbumdomwionkh.streamlit.app/"]]
+
+[[project]]
+command = "bioinformatics"
+repo = "computing-for-bioinformatics"
+featured = false
+summary = "fetching gene sequences and BFS/DFS on gene networks"
+stack = "Python, Biopython, Jupyter"
+links = [["open in Colab", "https://colab.research.google.com/github/WTavasi/computing-for-bioinformatics/blob/main/166082_sequences.ipynb"]]
 
 [[project]]
 command = "fleamart"

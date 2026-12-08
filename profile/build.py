@@ -681,8 +681,9 @@ def more_block(cfg, stats):
         name = link(s["url"], p["command"]) if s else esc(p["command"])
         lines.append(f"{name}{' ' * (w - len(p['command']))}{esc(p['summary'])}")
         lines.append(f"{' ' * w}{esc(p['stack'])}")
-        if p.get("demo"):
-            lines.append(f"{' ' * w}{link(p['demo'], 'live demo')}")
+        extra = [link(url, label) for label, url in p.get("links", [])]
+        if extra:
+            lines.append(" " * w + "  ·  ".join(extra))
     lines.append("</pre>")
     return "\n".join(lines)
 
