@@ -157,7 +157,7 @@ music    Principal clarinet in two orchestras.
     Swift, SwiftUI, UIKit, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/Jamo">source code</a> · 29 commits · pushed 2026-12-08
+    <a href="https://github.com/WTavasi/Jamo">source code</a> · 31 commits · pushed 2026-12-09
 </pre>
 <!-- END projects -->
 
@@ -193,7 +193,7 @@ music    Principal clarinet in two orchestras.
 STATUS     LAST UPDATE   PROJECT
 building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-escalation">elder-emergency-escalation</a>  <i># final-year project: real-time escalation engine</i>
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
-building   2026-12-08    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># SwiftUI rebuild of FinaTrack with a secure backend</i>
+building   2026-12-09    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># SwiftUI rebuild of FinaTrack with a secure backend</i>
 </pre>
 <!-- END ps -->
 
