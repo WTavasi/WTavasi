@@ -66,7 +66,7 @@ pid = 1003
 state = "building"
 name = "jamo"
 repo = "Jamo"
-note = "SwiftUI rebuild of FinaTrack with a secure backend"
+note = "security-first iPhone finance app; recovery and device approval done"
 
 # ---------------------------------------------------------------
 # $ ls ~/projects
@@ -113,18 +113,20 @@ stack = "Python, Flask, Docker, pytest"
 command = "jamo"
 repo = "Jamo"
 featured = true
-title = "Jamo: all your money in one place"
+title = "Jamo: everything you own and owe, in one private place"
 subtitle = "personal project, iOS"
-description = """Brings M-Pesa, bank and online accounts together on one \
-screen. The original UIKit app (FinaTrack) is being rebuilt in SwiftUI \
-with its own backend: signed device requests, a Secure Enclave PIN and \
-Keychain sessions, with services split into trust zones."""
+description = """A Kenya-first personal finance app for iPhone, built \
+security-first: sign-up, sign-in, devices and recovery come before any \
+money data. Every request is signed with the phone's own key, the app is \
+locked with a PIN or Face ID, new devices wait 24 hours before changing \
+security settings, and three recovery paths cover a lost phone, \
+authenticator or password. It grew out of FinaTrack, my first UIKit app."""
 proof = [
   "CI scans secrets, code, dependencies and images (gitleaks, Semgrep, OSV, Trivy)",
   "end-to-end sign-up and sign-in test against the full Docker stack",
-  "136 backend tests with coverage thresholds",
+  "162 backend tests with coverage thresholds",
 ]
-stack = "Swift, SwiftUI, UIKit, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions"
+stack = "Swift, SwiftUI, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions"
 
 [[project]]
 command = "solar-navigator"
@@ -141,6 +143,20 @@ featured = false
 summary = "my portfolio: an interactive 3D concert hall"
 stack = "JavaScript, Vite, GitHub Pages"
 links = [["live site", "https://wtavasi.github.io/personal-portfolio/"]]
+
+[[project]]
+command = "thalia"
+repo = "ThaliaMH"
+featured = false
+summary = "website for Thalia Mental Healthcare: team, impact, resources"
+stack = "React 19, React Router 7, Vite"
+
+[[project]]
+command = "tastify"
+repo = "Tastify"
+featured = false
+summary = "global food discovery site (in progress)"
+stack = "HTML, CSS, JavaScript (no framework)"
 
 [[project]]
 command = "matapredict"

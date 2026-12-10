@@ -24,7 +24,7 @@
 - **Who:** Wyclef Tavasi, final-year Computer Science & Informatics student at Strathmore University
 - **Looking for:** graduate or entry-level roles in **Cloud, DevOps and Networking**
 - **Available:** full-time from **January 2027**
-- **Best work:** [MzaziCare](https://github.com/WTavasi/elder-emergency-escalation) (real-time emergency escalation, 1,450 tests), [Jamo](https://github.com/WTavasi/Jamo) (iOS money app with a security-scanned backend) and a [consistent hashing load balancer](https://github.com/WTavasi/consistent-hashing-load-balancer)
+- **Best work:** [MzaziCare](https://github.com/WTavasi/elder-emergency-escalation) (real-time emergency escalation, 1,450 tests), [Jamo](https://github.com/WTavasi/Jamo) (security-first iPhone finance app with a scanned, tested backend) and a [consistent hashing load balancer](https://github.com/WTavasi/consistent-hashing-load-balancer)
 - **Core skills:** AWS, Docker, Kubernetes, Linux, Cisco networking, Python, TypeScript
 - **Experience:** Software Engineering Associate at Webmasters KE; Software Development & IT Support Intern at Delta Creative Solutions
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/WyclefTavasi) · [wycleftavasi@gmail.com](mailto:wycleftavasi@gmail.com)
@@ -141,28 +141,30 @@ music    Principal clarinet in two orchestras.
 <b>$ man jamo</b>
 
 <b>PROJECT</b>
-    Jamo: all your money in one place (personal project, iOS)
+    Jamo: everything you own and owe, in one private place (personal project, iOS)
 
 <b>WHAT IT DOES</b>
-    Brings M-Pesa, bank and online accounts together on one screen. The original UIKit app
-    (FinaTrack) is being rebuilt in SwiftUI with its own backend: signed device requests, a Secure
-    Enclave PIN and Keychain sessions, with services split into trust zones.
+    A Kenya-first personal finance app for iPhone, built security-first: sign-up, sign-in, devices
+    and recovery come before any money data. Every request is signed with the phone&#x27;s own key, the
+    app is locked with a PIN or Face ID, new devices wait 24 hours before changing security
+    settings, and three recovery paths cover a lost phone, authenticator or password. It grew out of
+    FinaTrack, my first UIKit app.
 
 <b>RESULTS</b>
     + CI scans secrets, code, dependencies and images (gitleaks, Semgrep, OSV, Trivy)
     + end-to-end sign-up and sign-in test against the full Docker stack
-    + 136 backend tests with coverage thresholds
+    + 162 backend tests with coverage thresholds
 
 <b>BUILT WITH</b>
-    Swift, SwiftUI, UIKit, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions
+    Swift, SwiftUI, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/Jamo">source code</a> · 31 commits · pushed 2026-12-09
+    <a href="https://github.com/WTavasi/Jamo">source code</a> · 32 commits · pushed 2026-12-10
 </pre>
 <!-- END projects -->
 
 <details>
-<summary><b>More projects</b> (3D graphics, my portfolio, machine learning, bioinformatics, Java)</summary>
+<summary><b>More projects</b> (3D graphics, web, machine learning, bioinformatics, Java)</summary>
 
 <!-- BEGIN more-projects -->
 <pre>
@@ -171,6 +173,10 @@ music    Principal clarinet in two orchestras.
 <a href="https://github.com/WTavasi/personal-portfolio">portfolio</a>         my portfolio: an interactive 3D concert hall
                   JavaScript, Vite, GitHub Pages
                   <a href="https://wtavasi.github.io/personal-portfolio/">live site</a>
+<a href="https://github.com/WTavasi/ThaliaMH">thalia</a>            website for Thalia Mental Healthcare: team, impact, resources
+                  React 19, React Router 7, Vite
+<a href="https://github.com/WTavasi/Tastify">tastify</a>           global food discovery site (in progress)
+                  HTML, CSS, JavaScript (no framework)
 <a href="https://github.com/WTavasi/MataPredict">matapredict</a>       matatu overcrowding prediction (team)
                   Python, scikit-learn, Streamlit
                   <a href="https://matapredict-5seiycsqmwbumdomwionkh.streamlit.app/">live demo</a>
@@ -193,7 +199,7 @@ music    Principal clarinet in two orchestras.
 STATUS     LAST UPDATE   PROJECT
 building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-escalation">elder-emergency-escalation</a>  <i># final-year project: real-time escalation engine</i>
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
-building   2026-12-09    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># SwiftUI rebuild of FinaTrack with a secure backend</i>
+building   2026-12-10    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; recovery and device approval done</i>
 </pre>
 <!-- END ps -->
 
