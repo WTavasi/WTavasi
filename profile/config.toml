@@ -77,6 +77,9 @@ note = "security-first iPhone finance app; recovery and device approval done"
 
 [[project]]
 command = "mzazicare"
+oneliner = "Real-time emergency escalation for elders at home (final-year project)"
+highlight = "1,450 automated tests; escalates 57 ms after a missed deadline"
+short_stack = "NestJS, PostgreSQL, Redis, Flutter, Docker"
 repo = "elder-emergency-escalation"
 featured = true
 title = "MzaziCare: emergency help for elders at home"
@@ -93,24 +96,10 @@ proof = [
 stack = "NestJS, PostgreSQL, Redis + BullMQ, WebSockets, Flutter, React, Docker, GitHub Actions"
 
 [[project]]
-command = "load-balancer"
-repo = "consistent-hashing-load-balancer"
-featured = true
-title = "Consistent Hashing Load Balancer"
-subtitle = "distributed systems"
-description = """Routes HTTP requests across containerised replicas \
-on a 512-slot hash ring with 9 virtual nodes per server. A heartbeat \
-monitor replaces failed replicas on its own, and a REST API adds or \
-removes them at runtime."""
-proof = [
-  "35 unit and API tests",
-  "only nearby requests move when a server leaves",
-  "live dashboard: ring, traffic split, recovery",
-]
-stack = "Python, Flask, Docker, pytest"
-
-[[project]]
 command = "jamo"
+oneliner = "Security-first personal finance app for iPhone"
+highlight = "CI security scans (gitleaks, Semgrep, Trivy); 162 backend tests"
+short_stack = "SwiftUI, NestJS, PostgreSQL, Vault, Docker"
 repo = "Jamo"
 featured = true
 title = "Jamo: everything you own and owe, in one private place"
@@ -127,6 +116,26 @@ proof = [
   "162 backend tests with coverage thresholds",
 ]
 stack = "Swift, SwiftUI, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions"
+
+[[project]]
+command = "load-balancer"
+oneliner = "Load balancer on a consistent hashing ring that heals failed replicas"
+highlight = "512-slot ring, 9 virtual nodes per server, 35 tests"
+short_stack = "Python, Flask, Docker"
+repo = "consistent-hashing-load-balancer"
+featured = true
+title = "Consistent Hashing Load Balancer"
+subtitle = "distributed systems"
+description = """Routes HTTP requests across containerised replicas \
+on a 512-slot hash ring with 9 virtual nodes per server. A heartbeat \
+monitor replaces failed replicas on its own, and a REST API adds or \
+removes them at runtime."""
+proof = [
+  "35 unit and API tests",
+  "only nearby requests move when a server leaves",
+  "live dashboard: ring, traffic split, recovery",
+]
+stack = "Python, Flask, Docker, pytest"
 
 [[project]]
 command = "solar-navigator"

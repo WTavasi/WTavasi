@@ -671,6 +671,19 @@ def projects_block(cfg, stats):
     return "\n\n".join(blocks)
 
 
+def featured_table(cfg, stats):
+    rs = stats["repo_stats"]
+    rows = ["| Project | What it is | Highlight | Built with |", "| --- | --- | --- | --- |"]
+    for p in cfg["project"]:
+        if not p.get("featured"):
+            continue
+        s = rs.get(p["repo"], {})
+        name = p["title"].split(":")[0]
+        cell = f"[**{name}**]({s['url']})" if s else f"**{name}**"
+        rows.append(f"| {cell} | {p['oneliner']} | {p['highlight']} | {p['short_stack']} |")
+    return "\n".join(rows)
+
+
 def more_block(cfg, stats):
     rs = stats["repo_stats"]
     items = [p for p in cfg["project"] if not p.get("featured")]
@@ -725,6 +738,7 @@ def main():
 
     text = README.read_text()
     text = replace_section(text, "ps", ps_block(cfg, stats))
+    text = replace_section(text, "featured", featured_table(cfg, stats))
     text = replace_section(text, "projects", projects_block(cfg, stats))
     text = replace_section(text, "more-projects", more_block(cfg, stats))
     README.write_text(text)
