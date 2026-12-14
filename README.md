@@ -71,7 +71,7 @@
     Swift, SwiftUI, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/Jamo">source code</a> · 32 commits · pushed 2026-12-10
+    <a href="https://github.com/WTavasi/Jamo">source code</a> · 37 commits · pushed 2026-12-13
 </pre>
 
 <pre>
@@ -94,7 +94,7 @@
     Python, Flask, Docker, pytest
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/consistent-hashing-load-balancer">source code</a> · 14 commits · pushed 2026-10-05
+    <a href="https://github.com/WTavasi/consistent-hashing-load-balancer">source code</a> · 19 commits · pushed 2026-12-10
 </pre>
 <!-- END projects -->
 
@@ -166,7 +166,7 @@
 STATUS     LAST UPDATE   PROJECT
 building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-escalation">elder-emergency-escalation</a>  <i># final-year project: real-time escalation engine</i>
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
-building   2026-12-10    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; recovery and device approval done</i>
+building   2026-12-13    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; recovery and device approval done</i>
 </pre>
 <!-- END ps -->
 
