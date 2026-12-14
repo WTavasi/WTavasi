@@ -266,10 +266,3 @@ art     Visual art and design; always exploring something new.
 ```
 
 </details>
-
-<details>
-<summary><b>How this page updates itself</b></summary>
-
-A daily <a href="https://github.com/WTavasi/WTavasi/blob/main/.github/workflows/profile.yml">GitHub Actions workflow</a> pulls live numbers from the GitHub REST and GraphQL APIs, redraws the terminal, stack, streak and snake images, publishes them to the <code>output</code> branch, and commits any change to this README. The text lives in <a href="https://github.com/WTavasi/WTavasi/blob/main/profile/config.toml">config.toml</a> and the generator is <a href="https://github.com/WTavasi/WTavasi/blob/main/profile/build.py">build.py</a> (Python standard library only).
-
-</details>
