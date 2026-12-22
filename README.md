@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/WyclefTavasi"><img src="https://img.shields.io/badge/LinkedIn-Wyclef_Tavasi-6E40C9?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=2EA043" alt="LinkedIn" /></a>
   <a href="mailto:wycleftavasi@gmail.com"><img src="https://img.shields.io/badge/Email-wycleftavasi%40gmail.com-6E40C9?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=2EA043" alt="Email" /></a>
-  <a href="https://wtavasi.github.io/personal-portfolio/"><img src="https://img.shields.io/badge/Portfolio-wtavasi.github.io-6E40C9?style=for-the-badge&logo=githubpages&logoColor=FFFFFF&labelColor=2EA043" alt="Portfolio" /></a>
 </p>
 
 <p align="center"><b>Final-year Computer Science &amp; Informatics student building cloud infrastructure and secure backends.<br />Open to Cloud, DevOps and Networking roles from January 2027.</b></p>
@@ -138,9 +137,6 @@
 <pre>
 <a href="https://github.com/WTavasi/3D-Solar-Navigator">solar-navigator</a>   interactive 3D Solar System, graphics from scratch (team; I ran testing and CI)
                   C++17, CMake, CTest, GitHub Actions
-<a href="https://github.com/WTavasi/personal-portfolio">portfolio</a>         my portfolio: an interactive 3D concert hall
-                  JavaScript, Vite, GitHub Pages
-                  <a href="https://wtavasi.github.io/personal-portfolio/">live site</a>
 <a href="https://github.com/WTavasi/ThaliaMH">thalia</a>            website for Thalia Mental Healthcare: team, impact, resources
                   React 19, React Router 7, Vite
 <a href="https://github.com/WTavasi/Tastify">tastify</a>           global food discovery site (in progress)
