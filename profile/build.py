@@ -666,6 +666,8 @@ def projects_block(cfg, stats):
             who = "commits by me" if p.get("team") else "commits"
             lines.append(f"    {link(s['url'], 'source code')} · {s['commits']:,} {who} · "
                          f"pushed {s['pushed']}")
+        for label, url in p.get("links", []):
+            lines.append(f"    {link(url, label)}")
         lines.append("</pre>")
         blocks.append("\n".join(lines))
     return "\n\n".join(blocks)
@@ -680,6 +682,8 @@ def featured_table(cfg, stats):
         s = rs.get(p["repo"], {})
         name = p["title"].split(":")[0]
         cell = f"[**{name}**]({s['url']})" if s else f"**{name}**"
+        for label, url in p.get("links", []):
+            cell += f"<br />[{label}]({url})"
         rows.append(f"| {cell} | {p['oneliner']} | {p['highlight']} | {p['short_stack']} |")
     return "\n".join(rows)
 

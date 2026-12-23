@@ -17,8 +17,8 @@
 | Project | What it is | Highlight | Built with |
 | --- | --- | --- | --- |
 | [**MzaziCare**](https://github.com/WTavasi/elder-emergency-escalation) | Real-time emergency escalation for elders at home (final-year project) | 1,450 automated tests; escalates 57 ms after a missed deadline | NestJS, PostgreSQL, Redis, Flutter, Docker |
-| [**Jamo**](https://github.com/WTavasi/Jamo) | Security-first personal finance app for iPhone | CI security scans (gitleaks, Semgrep, Trivy); 162 backend tests | SwiftUI, NestJS, PostgreSQL, Vault, Docker |
-| [**Consistent Hashing Load Balancer**](https://github.com/WTavasi/consistent-hashing-load-balancer) | Load balancer on a consistent hashing ring that heals failed replicas | 512-slot ring, 9 virtual nodes per server, 35 tests | Python, Flask, Docker |
+| [**Jamo**](https://github.com/WTavasi/Jamo) | Security-first personal finance app for iPhone | CI security scans (gitleaks, Semgrep, Trivy); 220+ backend tests | SwiftUI, NestJS, PostgreSQL, Vault, Docker |
+| [**AgentHive**](https://github.com/WTavasi/AgentHive)<br />[live demo](https://agenthive-static.vercel.app/) | A town of agents whose memories live on servers picked by a consistent hash ring; crash one and watch it recover | 31% of agents moved after a crash, against 73% with plain hashing; 56 tests | Python, FastAPI, Redis, Docker, Kubernetes |
 <!-- END featured -->
 
 <details>
@@ -56,15 +56,15 @@
 
 <b>WHAT IT DOES</b>
     A Kenya-first personal finance app for iPhone, built security-first: sign-up, sign-in, devices
-    and recovery come before any money data. Every request is signed with the phone&#x27;s own key, the
-    app is locked with a PIN or Face ID, new devices wait 24 hours before changing security
-    settings, and three recovery paths cover a lost phone, authenticator or password. It grew out of
-    FinaTrack, my first UIKit app.
+    and recovery came first, then accounts, transactions, goals and multiple currencies. Every
+    request is signed with the phone&#x27;s own key, the app is locked with a PIN or Face ID, new devices
+    wait 24 hours before changing security settings, and three recovery paths cover a lost phone,
+    authenticator or password. It grew out of FinaTrack, my first UIKit app.
 
 <b>RESULTS</b>
     + CI scans secrets, code, dependencies and images (gitleaks, Semgrep, OSV, Trivy)
     + end-to-end sign-up and sign-in test against the full Docker stack
-    + 162 backend tests with coverage thresholds
+    + 220+ backend tests with coverage thresholds
 
 <b>BUILT WITH</b>
     Swift, SwiftUI, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions
@@ -74,26 +74,28 @@
 </pre>
 
 <pre>
-<b>$ man load-balancer</b>
+<b>$ man agenthive</b>
 
 <b>PROJECT</b>
-    Consistent Hashing Load Balancer (distributed systems)
+    AgentHive: crash a server and see who forgets (distributed systems)
 
 <b>WHAT IT DOES</b>
-    Routes HTTP requests across containerised replicas on a 512-slot hash ring with 9 virtual nodes
-    per server. A heartbeat monitor replaces failed replicas on its own, and a REST API adds or
-    removes them at runtime.
+    Each agent&#x27;s memories sit in the RAM of one server, chosen by a consistent hash ring. When
+    servers join, leave or crash, a reconciler hands agents over live or restores them from Redis
+    snapshots. It runs as local processes, Docker containers or Kubernetes pods with autoscaling,
+    and grew out of my consistent hashing load balancer, which is still inside.
 
 <b>RESULTS</b>
-    + 35 unit and API tests
-    + only nearby requests move when a server leaves
-    + live dashboard: ring, traffic split, recovery
+    + one of 3 pods crashed: 31% of agents moved, against 73% with hash(id) % N
+    + no failed requests in a local stress test with a crash and a new pod
+    + 56 tests: 21 for AgentHive, 35 for the load balancer
 
 <b>BUILT WITH</b>
-    Python, Flask, Docker, pytest
+    Python, FastAPI, Flask, WebSockets, Redis, Docker, Kubernetes, Prometheus, JavaScript
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/consistent-hashing-load-balancer">source code</a> · 19 commits · pushed 2026-12-10
+    <a href="https://github.com/WTavasi/AgentHive">source code</a> · 24 commits · pushed 2026-12-23
+    <a href="https://agenthive-static.vercel.app/">live demo</a>
 </pre>
 <!-- END projects -->
 
@@ -135,15 +137,12 @@
 
 <!-- BEGIN more-projects -->
 <pre>
+<a href="https://github.com/WTavasi/Tastify">tastify</a>           world food explorer: 53 dishes, smart search, 245 tests, WCAG 2.2 AA checks in CI
+                  Node.js, Express, SQLite, JavaScript, Playwright
 <a href="https://github.com/WTavasi/3D-Solar-Navigator">solar-navigator</a>   interactive 3D Solar System, graphics from scratch (team; I ran testing and CI)
                   C++17, CMake, CTest, GitHub Actions
-portfolio         my portfolio: an interactive 3D concert hall
-                  JavaScript, Vite, GitHub Pages
-                  <a href="https://wtavasi.github.io/personal-portfolio/">live site</a>
-<a href="https://github.com/WTavasi/ThaliaMH">thalia</a>            website for Thalia Mental Healthcare: team, impact, resources
+<a href="https://github.com/WTavasi/ThaliaMH">thalia</a>            mental health awareness site (school group project)
                   React 19, React Router 7, Vite
-<a href="https://github.com/WTavasi/Tastify">tastify</a>           global food discovery site (in progress)
-                  HTML, CSS, JavaScript (no framework)
 <a href="https://github.com/WTavasi/MataPredict">matapredict</a>       matatu overcrowding prediction (team)
                   Python, scikit-learn, Streamlit
                   <a href="https://matapredict-5seiycsqmwbumdomwionkh.streamlit.app/">live demo</a>
@@ -165,7 +164,9 @@ portfolio         my portfolio: an interactive 3D concert hall
 STATUS     LAST UPDATE   PROJECT
 building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-escalation">elder-emergency-escalation</a>  <i># final-year project: real-time escalation engine</i>
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
-building   2026-12-22    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; recovery and device approval done</i>
+building   2026-12-22    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; now adding money features</i>
+building   2026-12-23    <a href="https://github.com/WTavasi/AgentHive">agenthive</a>  <i># distributed systems demo on a hash ring</i>
+building   2026-12-23    <a href="https://github.com/WTavasi/Tastify">tastify</a>  <i># adding more dishes</i>
 </pre>
 <!-- END ps -->
 
