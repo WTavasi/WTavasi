@@ -70,7 +70,7 @@
     Swift, SwiftUI, NestJS, PostgreSQL, Prisma, Redis, Vault, Docker, GitHub Actions
 
 <b>LINKS</b>
-    <a href="https://github.com/WTavasi/Jamo">source code</a> · 37 commits · pushed 2026-12-15
+    <a href="https://github.com/WTavasi/Jamo">source code</a> · 37 commits · pushed 2026-12-22
 </pre>
 
 <pre>
@@ -137,6 +137,9 @@
 <pre>
 <a href="https://github.com/WTavasi/3D-Solar-Navigator">solar-navigator</a>   interactive 3D Solar System, graphics from scratch (team; I ran testing and CI)
                   C++17, CMake, CTest, GitHub Actions
+portfolio         my portfolio: an interactive 3D concert hall
+                  JavaScript, Vite, GitHub Pages
+                  <a href="https://wtavasi.github.io/personal-portfolio/">live site</a>
 <a href="https://github.com/WTavasi/ThaliaMH">thalia</a>            website for Thalia Mental Healthcare: team, impact, resources
                   React 19, React Router 7, Vite
 <a href="https://github.com/WTavasi/Tastify">tastify</a>           global food discovery site (in progress)
@@ -162,7 +165,7 @@
 STATUS     LAST UPDATE   PROJECT
 building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-escalation">elder-emergency-escalation</a>  <i># final-year project: real-time escalation engine</i>
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
-building   2026-12-15    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; recovery and device approval done</i>
+building   2026-12-22    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; recovery and device approval done</i>
 </pre>
 <!-- END ps -->
 
