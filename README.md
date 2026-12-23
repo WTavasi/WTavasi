@@ -166,7 +166,7 @@ building   2026-11-26    <a href="https://github.com/WTavasi/elder-emergency-esc
 uploading  -             kubernetes-deployment  <i># multi-service e-commerce app; repo soon</i>
 building   2026-12-22    <a href="https://github.com/WTavasi/Jamo">jamo</a>  <i># security-first iPhone finance app; now adding money features</i>
 building   2026-12-23    <a href="https://github.com/WTavasi/AgentHive">agenthive</a>  <i># distributed systems demo on a hash ring</i>
-building   2026-12-23    <a href="https://github.com/WTavasi/Tastify">tastify</a>  <i># adding more dishes</i>
+building   2026-12-22    <a href="https://github.com/WTavasi/Tastify">tastify</a>  <i># adding more dishes</i>
 </pre>
 <!-- END ps -->
 
