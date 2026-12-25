@@ -621,6 +621,34 @@ def streak_svg(cfg, stats, theme: str) -> str:
     return window(width, height, "contributions", t, "\n".join(body), "", label)
 
 
+# ---------------------------------------------------------------- project SVGs
+
+
+def project_svg(cfg, p, theme: str) -> str:
+    t = THEMES[theme]
+    width = 760
+    name = p["title"].split(":")[0]
+    y = BAR_H + 32
+    body = [f'<text x="{PAD}" y="{y}" fill="{t["accent2"]}" style="font-size:20px;font-weight:bold">{esc(name)}</text>']
+    y += 25
+    for line in textwrap.wrap(p["oneliner"], int((width - 2 * PAD) / CW)):
+        body.append(text_el(PAD, y, esc(line), "", t["text"]))
+        y += LH
+    y += 6
+    for item in p["highlights"]:
+        body.append(text_el(PAD, y, f'<tspan fill="{t["accent"]}" font-weight="bold">+</tspan> {esc(item)}', "", t["text"]))
+        y += LH
+    y -= 2
+    x = PAD
+    for tech in p["short_stack"].split(", "):
+        w = len(tech) * 7.3 + 20
+        body.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="22" rx="11" fill="{t["bar"]}" stroke="{t["border"]}"/>'
+                    f'<text x="{x + w / 2:.1f}" y="{y + 15}" text-anchor="middle" fill="{t["dim"]}" style="font-size:12px">{esc(tech)}</text>')
+        x += w + 8
+    label = f"{name}: {p['oneliner']}. {'. '.join(p['highlights'])}. Built with {p['short_stack']}."
+    return window(width, y + 22 + 18, f"~/projects/{p['command']}", t, "\n".join(body), "", label)
+
+
 # ---------------------------------------------------------------- README sections
 
 
@@ -673,19 +701,28 @@ def projects_block(cfg, stats):
     return "\n\n".join(blocks)
 
 
-def featured_table(cfg, stats):
-    rs = stats["repo_stats"]
-    rows = ["| Project | What it is | Highlight | Built with |", "| --- | --- | --- | --- |"]
+def featured_block(cfg):
+    """One clickable terminal card per featured project, with plain links below it."""
+    base = f"https://raw.githubusercontent.com/{cfg['user']}/{cfg['user']}/output"
+    blocks = []
     for p in cfg["project"]:
         if not p.get("featured"):
             continue
-        s = rs.get(p["repo"], {})
+        repo = f"https://github.com/{cfg['user']}/{p['repo']}"
+        img = f"{base}/project-{p['command']}"
         name = p["title"].split(":")[0]
-        cell = f"[**{name}**]({s['url']})" if s else f"**{name}**"
-        for label, url in p.get("links", []):
-            cell += f"<br />[{label}]({url})"
-        rows.append(f"| {cell} | {p['oneliner']} | {p['highlight']} | {p['short_stack']} |")
-    return "\n".join(rows)
+        alt = f"{name}: {p['oneliner']}. {'. '.join(p['highlights'])}. Built with {p['short_stack']}."
+        links = [link(repo, f"{name} source code")] + [
+            link(url, f"{name} {label}") for label, url in p.get("links", [])]
+        blocks.append(f"""<p align="center">
+<a href="{repo}"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="{img}-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="{img}-light.svg" />
+  <img width="100%" alt="{esc(alt)}" src="{img}-dark.svg" />
+</picture></a>
+<br />{" · ".join(links)}
+</p>""")
+    return "\n\n".join(blocks)
 
 
 def more_block(cfg, stats):
@@ -737,12 +774,15 @@ def main():
     for theme in THEMES:
         (DIST / f"terminal-{theme}.svg").write_text(hero_svg(cfg, stats, theme))
         (DIST / f"stack-{theme}.svg").write_text(stack_svg(cfg, icons, theme))
+        for p in cfg["project"]:
+            if p.get("featured"):
+                (DIST / f"project-{p['command']}-{theme}.svg").write_text(project_svg(cfg, p, theme))
         if stats.get("calendar"):
             (DIST / f"streak-{theme}.svg").write_text(streak_svg(cfg, stats, theme))
 
     text = README.read_text()
     text = replace_section(text, "ps", ps_block(cfg, stats))
-    text = replace_section(text, "featured", featured_table(cfg, stats))
+    text = replace_section(text, "featured", featured_block(cfg))
     text = replace_section(text, "projects", projects_block(cfg, stats))
     text = replace_section(text, "more-projects", more_block(cfg, stats))
     README.write_text(text)

@@ -14,11 +14,32 @@
 ### Featured projects
 
 <!-- BEGIN featured -->
-| Project | What it is | Highlight | Built with |
-| --- | --- | --- | --- |
-| [**MzaziCare**](https://github.com/WTavasi/elder-emergency-escalation) | Real-time emergency escalation for elders at home (final-year project) | 1,450 automated tests; escalates 57 ms after a missed deadline | NestJS, PostgreSQL, Redis, Flutter, Docker |
-| [**Jamo**](https://github.com/WTavasi/Jamo) | Security-first personal finance app for iPhone | CI security scans (gitleaks, Semgrep, Trivy); 220+ backend tests | SwiftUI, NestJS, PostgreSQL, Vault, Docker |
-| [**AgentHive**](https://github.com/WTavasi/AgentHive)<br />[live demo](https://agenthive-static.vercel.app/) | A town of agents whose memories live on servers picked by a consistent hash ring; crash one and watch it recover | 31% of agents moved after a crash, against 73% with plain hashing; 56 tests | Python, FastAPI, Redis, Docker, Kubernetes |
+<p align="center">
+<a href="https://github.com/WTavasi/elder-emergency-escalation"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-mzazicare-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-mzazicare-light.svg" />
+  <img width="100%" alt="MzaziCare: Real-time emergency escalation for elders at home (final-year project). 1,450 automated tests. Escalates 57 ms after a missed deadline. Built with NestJS, PostgreSQL, Redis, Flutter, Docker." src="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-mzazicare-dark.svg" />
+</picture></a>
+<br /><a href="https://github.com/WTavasi/elder-emergency-escalation">MzaziCare source code</a>
+</p>
+
+<p align="center">
+<a href="https://github.com/WTavasi/Jamo"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-jamo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-jamo-light.svg" />
+  <img width="100%" alt="Jamo: Security-first personal finance app for iPhone. 220+ backend tests. Every change scanned for secrets, unsafe code and vulnerable packages. Built with SwiftUI, NestJS, PostgreSQL, Vault, Docker." src="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-jamo-dark.svg" />
+</picture></a>
+<br /><a href="https://github.com/WTavasi/Jamo">Jamo source code</a>
+</p>
+
+<p align="center">
+<a href="https://github.com/WTavasi/AgentHive"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-agenthive-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-agenthive-light.svg" />
+  <img width="100%" alt="AgentHive: A distributed system you can break: crash a server and watch its agents recover. After a crash, 31% of agents had to move, against 73% with plain hashing. 56 automated tests. Built with Python, FastAPI, Redis, Docker, Kubernetes." src="https://raw.githubusercontent.com/WTavasi/WTavasi/output/project-agenthive-dark.svg" />
+</picture></a>
+<br /><a href="https://github.com/WTavasi/AgentHive">AgentHive source code</a> · <a href="https://agenthive-static.vercel.app/">AgentHive live demo</a>
+</p>
 <!-- END featured -->
 
 <details>
