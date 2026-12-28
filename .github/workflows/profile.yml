@@ -1,7 +1,8 @@
 name: profile
 
-# Redraws the contribution snake once a day and saves it to the "output"
-# branch, which the README links to. Nothing else on the page is generated.
+# Once a day, redraws the header (with live GitHub numbers) and the
+# contribution snake, and saves them to the "output" branch, which the
+# README links to. Nothing else on the page is generated.
 
 on:
   schedule:
@@ -11,6 +12,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profile.yml"
+      - "profile/**"
 
 permissions:
   contents: write
@@ -20,10 +22,17 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  snake:
+  images:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v6
+
+      - name: Draw the header
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 profile/header.py
+
       # color_dots = five colours: no contributions, then light to heavy days.
       - name: Draw the snake
         uses: Platane/snk/svg-only@v3

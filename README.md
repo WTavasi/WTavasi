@@ -1,14 +1,15 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/main/assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/main/assets/header-light.svg" />
-  <img width="100%" alt="Wyclef Tavasi. Cloud, DevOps and Networking. Available full-time from January 2027, based in the United States. Beside the text, a ring of three servers loses one and traffic moves to the other two." src="https://raw.githubusercontent.com/WTavasi/WTavasi/main/assets/header-dark.svg" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/header-phone-dark.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/header-phone-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/header-light.svg" />
+  <img width="100%" alt="Wyclef Tavasi. Cloud, DevOps and Networking. Available full-time from January 2027, based in the United States. A cloud sends data to three servers; one fails and the other two keep running." src="https://raw.githubusercontent.com/WTavasi/WTavasi/output/header-dark.svg" />
 </picture>
 </p>
 
 <p align="center">
-<b>I build and deploy backends that keep working when something fails.</b><br />
-Open to Cloud, DevOps and Networking roles in the United States from January 2027.
+<b>I build and deploy backends that keep working when something fails.</b>
 </p>
 
 <p align="center">
@@ -23,7 +24,7 @@ Open to Cloud, DevOps and Networking roles in the United States from January 202
 
 An elder presses for help. The system scores how serious it is, then asks caregivers, family and responders in turn until someone accepts.
 
-<a href="https://github.com/WTavasi/elder-emergency-escalation"><img width="100%" alt="Four MzaziCare screens: the help button, ten seconds to cancel, the caregiver's alert, and the elder seeing who is coming" src="https://raw.githubusercontent.com/WTavasi/WTavasi/main/assets/mzazicare-screens.png" /></a>
+<a href="https://github.com/WTavasi/elder-emergency-escalation"><img width="100%" alt="Four MzaziCare screens: the help button, ten seconds to cancel, a caregiver on the way, and the elder seeing who is coming" src="https://raw.githubusercontent.com/WTavasi/WTavasi/main/assets/mzazicare-screens.png" /></a>
 
 **1,450** automated tests · **57 ms** to escalate after a missed deadline · live updates in **16 ms**
 
@@ -76,7 +77,7 @@ Built with C++17 · CMake · CTest · GitHub Actions
 </details>
 
 <details>
-<summary><b>MataPredict</b>: predicts which matatu (minibus) rides into Nairobi will be overcrowded</summary>
+<summary><b>MataPredict</b>: predicts which minibus rides will be overcrowded</summary>
 <br />
 
 A team machine learning project trained on 6,249 rides. The model finds about 95% of the overcrowded ones, and is right 56% of the time when it raises a warning. I worked on data collection and the data pipeline.
@@ -111,6 +112,18 @@ Built with Python · Biopython · Jupyter
 
 </details>
 
+<details>
+<summary><b>Browser piano</b>: a two-octave keyboard you can play on screen</summary>
+<br />
+
+Choose piano, organ, synth or flute, and shift the key up or down by up to eight semitones. The sound is generated in the browser.
+
+Built with HTML5 Canvas · Web Audio API · JavaScript
+
+[Source code](https://github.com/WTavasi/simple-piano-project)
+
+</details>
+
 ## Skills
 
 <table>
@@ -140,7 +153,7 @@ Coursework and exams completed December 2026. Degree to be awarded July 2027.
 
 ## Away from the keyboard
 
-I'm a clarinetist. In Kenya I was principal clarinet in two orchestras, played more than 15 concerts with them and mentored 13 students. Before that, I led a school band of almost 50 to national level.
+I'm a clarinetist. I was principal clarinet in two orchestras, played more than 15 concerts with them and mentored 13 students. Before that, I led a school band of almost 50 to national level.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WTavasi/WTavasi/output/snake-dark.svg" />
